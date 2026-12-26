@@ -4,7 +4,7 @@
 
 [All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [Browse this career stage](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/new-grad/README.md) · [Selection rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-23 to 2026-12-25 UTC** · Refreshed daily · Up to 3, one per employer.
+**0 picks** · Employer publication dates **2026-12-24 to 2026-12-26 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
